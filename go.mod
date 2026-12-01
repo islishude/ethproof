@@ -3,7 +3,7 @@ module github.com/islishude/ethproof
 go 1.26.2
 
 require (
-	github.com/attestantio/go-eth2-client v0.30.1
+	github.com/attestantio/go-eth2-client v0.30.3
 	github.com/ethereum/go-ethereum v1.17.10
 	github.com/gofrs/flock v0.13.0
 	github.com/golang/snappy v1.0.1-0.20260716114414-9ae09f520e93
