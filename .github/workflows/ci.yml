@@ -77,7 +77,7 @@ jobs:
         with:
           go-version: stable
       - run: make pos-e2e-test
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: pos-e2e-${{ matrix.fork }}-logs
